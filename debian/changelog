@@ -1,9 +1,9 @@
-nvidia-graphics-drivers (580.196.07-3) UNRELEASED; urgency=medium
+nvidia-graphics-drivers (580.196.11-1) UNRELEASED; urgency=medium
 
-  * new upstream 580.196.07
+  * new upstream 580.196.11
   * 修复支持 580 的显卡使用 nvidia-detect 提示不支持的问题
 
- -- gfdgd_xi <3025613752@qq.com>  Fri, 23 Oct 2026 13:35:55 +0800
+ -- gfdgd_xi <3025613752@qq.com>  Mon, 30 Nov 2026 22:12:12 +0800
 
 nvidia-graphics-drivers (580.105.08-0deepin2) unstable; urgency=medium
 
